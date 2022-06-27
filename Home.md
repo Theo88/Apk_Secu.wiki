@@ -9,7 +9,17 @@
 
 * Android Emulators https://www.genymotion.com/
 * Burp Suite https://portswigger.net/burp
+* Byte Code Viewer https://bytecodeviewer.com/
 
+
+
+* JADX - Dex to Java decompiler https://github.com/skylot/jadx
+
+![](https://user-images.githubusercontent.com/118523/142730720-839f017e-38db-423e-b53f-39f5f0a0316f.png)
+
+* APK Easy Tool https://forum.xda-developers.com/t/discontinued-windows-apk-easy-tool-v1-60-2022-06-23.3333960/
+
+![](https://forum.xda-developers.com/attachments/image-1-png.5643673/)
 
 
 ## # Learning: 
