@@ -3,10 +3,20 @@
 Youtube Source : https://www.youtube.com/watch?v=iMNs8YAy6pk&ab_channel=sambal0x
 
 https://arben.sh/bugbounty/Configuring-Frida-with-Burp-and-GenyMotion-to-bypass-SSL-Pinning/
-
+https://www.youtube.com/watch?v=e2Eaku7tM54&ab_channel=ChandrapalBadshah
 
 **ANDROID X86 with Genymotion emulator**
 for example: https://github.com/frida/frida/releases
 [frida-server-15.1.27-android-x86.xz](https://github.com/frida/frida/releases/download/15.1.27/frida-server-15.1.27-android-x86.xz)
-13.7 MB
-7 days ago
+
+dezip first
+
+adb push fridaserver /data/local/tmp/frida-server
+
+ls -al
+chmod 755 frida
+
+
+Frida Code Share Script
+https://codeshare.frida.re/
+
