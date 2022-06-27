@@ -15,7 +15,7 @@
 
 ![](https://portswigger.net/burp/images/bs-pro-laptop.png)
 
-* Byte Code Viewer https://bytecodeviewer.com/
+* ByteCode Viewer https://bytecodeviewer.com/
 
 ![](https://bytecodeviewer.com/images/banner.jpg)
 
