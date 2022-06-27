@@ -33,6 +33,9 @@
 * https://www.youtube.com/AndroidAppSec
 * https://github.com/RavikumarRamesh/hpAndro1337/tree/main/Android%20AppSec%20(Kotlin)
 * Frida https://www.youtube.com/watch?v=iMNs8YAy6pk&list=PLXTKrjaFK4buFqW36Ci-b9dTOxjDTdAI4&index=3
+* Android Application Pentesting - Mystikcon 2020 https://www.youtube.com/watch?v=NrxTBcjAL8A
+* Android Application Pinning Bypass | Pinned @ HackTheBox https://www.youtube.com/watch?v=CJR_BSIStmE&t=318s
+
 
 ## Scripts:
 
