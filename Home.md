@@ -5,6 +5,10 @@
 
 ## Offline tools:
 
+* Android Emulators https://www.genymotion.com/
+* Burp Suite https://portswigger.net/burp
+
+
 
 ## # Learning: 
 
