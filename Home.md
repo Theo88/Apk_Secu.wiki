@@ -7,6 +7,14 @@
 
 ## Offline tools:
 
+* FRIDA https://frida.re/
+
+* Xposed https://repo.xposed.info/module/de.robv.android.xposed.installer
+> SSLUnpinning - Certificate Pinning Bypass
+> TrustMeAlready
+
+
+
 * Android Emulators https://www.genymotion.com/
 
 ![](https://www.genymotion.com/wp-content/uploads/2021/02/image-paas.png)
@@ -36,6 +44,7 @@
 * Android Application Pentesting - Mystikcon 2020 https://www.youtube.com/watch?v=NrxTBcjAL8A
 * Android Application Pinning Bypass | Pinned @ HackTheBox https://www.youtube.com/watch?v=CJR_BSIStmE&t=318s
 *  https://maoutis.github.io/
+* Step by step guide link FRIDA Genymotion and Burp Suite https://arben.sh/bugbounty/Configuring-Frida-with-Burp-and-GenyMotion-to-bypass-SSL-Pinning/
 
 
 ## Scripts:
