@@ -3,7 +3,7 @@
 Youtube Source : https://www.youtube.com/watch?v=iMNs8YAy6pk&ab_channel=sambal0x
 
 
-ANDROID X86 with Genymotion emulator
+**ANDROID X86 with Genymotion emulator**
 for example: https://github.com/frida/frida/releases
 [frida-server-15.1.27-android-x86.xz](https://github.com/frida/frida/releases/download/15.1.27/frida-server-15.1.27-android-x86.xz)
 13.7 MB
