@@ -8,10 +8,16 @@
 ## Offline tools:
 
 * Android Emulators https://www.genymotion.com/
+
+![](https://www.genymotion.com/wp-content/uploads/2021/02/image-paas.png)
+
 * Burp Suite https://portswigger.net/burp
+
+![](https://portswigger.net/burp/images/bs-pro-laptop.png)
+
 * Byte Code Viewer https://bytecodeviewer.com/
 
-
+![](https://bytecodeviewer.com/images/banner.jpg)
 
 * JADX - Dex to Java decompiler https://github.com/skylot/jadx
 
