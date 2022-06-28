@@ -35,6 +35,9 @@
 
 ![](https://forum.xda-developers.com/attachments/image-1-png.5643673/)
 
+* dbSPY   DLL usefull for Xamarin dll investigation   https://github.com/dnSpy/dnSpy
+
+
 
 ## # Learning: 
 
