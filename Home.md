@@ -42,6 +42,8 @@
 * Decompress DLL from xamarin with  "python Xamarin_XALZ_decompress.py name-of-compress.dll name-of-newfile.dll"
 source python script: https://github.com/x41sec/tools/blob/master/Mobile/Xamarin/Xamarin_XALZ_decompress.py
 
+* DLL investigation ILSpy https://github.com/icsharpcode/ILSpy
+
 ## # Learning: 
 
 * https://www.youtube.com/AndroidAppSec
