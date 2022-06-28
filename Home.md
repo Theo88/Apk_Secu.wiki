@@ -37,7 +37,7 @@
 
 * dbSPY   DLL usefull for Xamarin dll investigation   https://github.com/dnSpy/dnSpy
 
-
+![](https://github.com/dnSpy/dnSpy/raw/master/images/debug-animated.gif)
 
 ## # Learning: 
 
