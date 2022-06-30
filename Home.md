@@ -39,6 +39,9 @@
 
 ![](https://github.com/dnSpy/dnSpy/raw/master/images/debug-animated.gif)
 
+List of OpCodes
+https://7d2dsdx.github.io/Tutorials/index.html?OpCodesExample.html
+
 * Decompress DLL from xamarin with  "python Xamarin_XALZ_decompress.py name-of-compress.dll name-of-newfile.dll"
 source python script: https://github.com/x41sec/tools/blob/master/Mobile/Xamarin/Xamarin_XALZ_decompress.py
 
