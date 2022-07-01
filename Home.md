@@ -7,6 +7,12 @@
 
 ## Offline tools:
 
+* Raccoon - The APK downloader from google Play Store: https://raccoon.onyxbits.de/
+https://github.com/onyxbits/Raccoon
+
+![image](https://user-images.githubusercontent.com/53623094/176824264-c9bf9399-bc9b-44a6-8d1e-a77a52b953ed.png)
+
+
 * FRIDA https://frida.re/
 
 * Xposed https://repo.xposed.info/module/de.robv.android.xposed.installer
