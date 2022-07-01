@@ -7,12 +7,6 @@
 
 ## Offline tools:
 
-* Raccoon - The APK downloader from google Play Store: https://raccoon.onyxbits.de/
-https://github.com/onyxbits/Raccoon 
-*** Use a different account from your regular one to login on google playstore and use Raccoon
-
-![image](https://user-images.githubusercontent.com/53623094/176824264-c9bf9399-bc9b-44a6-8d1e-a77a52b953ed.png)
-
 
 * FRIDA https://frida.re/
 
@@ -53,6 +47,16 @@ https://7d2dsdx.github.io/Tutorials/index.html?OpCodesExample.html
 source python script: https://github.com/x41sec/tools/blob/master/Mobile/Xamarin/Xamarin_XALZ_decompress.py
 
 * DLL investigation ILSpy https://github.com/icsharpcode/ILSpy
+
+
+* Raccoon - The APK downloader from google Play Store: https://raccoon.onyxbits.de/
+https://github.com/onyxbits/Raccoon 
+*** Use a different account from your regular one to login on google playstore and use Raccoon
+
+![image](https://user-images.githubusercontent.com/53623094/176824264-c9bf9399-bc9b-44a6-8d1e-a77a52b953ed.png)
+
+
+
 
 ## # Learning: 
 
