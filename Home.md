@@ -56,6 +56,10 @@ https://github.com/onyxbits/Raccoon
 ![image](https://user-images.githubusercontent.com/53623094/176824264-c9bf9399-bc9b-44a6-8d1e-a77a52b953ed.png)
 
 
+* An Intent traffic monitoring tool. [2Y2s1mple]
+/[xintent] https://github.com/2Y2s1mple/xintent
+
+![image](https://user-images.githubusercontent.com/53623094/177004702-c623f025-8d78-48e8-a152-9f775da5ec69.png)
 
 
 ## # Learning: 
